@@ -1,0 +1,210 @@
+---
+title: "GESTPAUS: gesture phases and pauses - analysis report"
+author: "Delphine Charuau"
+date: "`r format(Sys.Date(), '%d/%m/%Y')`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 2
+    toc_float: true
+    code_folding: hide
+    df_print: kable
+---
+
+This report runs `analysis.R` and displays every table, test and figure produced
+by the script. The code is read from `analysis.R` (single source of truth): edit
+the analyses there, then knit this file again to refresh the report. Use the
+**Code** buttons to show or hide the code. The working directory is the project
+root (the folder that contains `analysis.R` and `data/`).
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE,
+                      fig.width = 7, fig.height = 5, dpi = 120, fig.align = "center")
+knitr::read_chunk("analysis.R")
+```
+
+# 0. Setup
+
+```{r sec0}
+```
+
+# 1. Data preparation
+
+```{r sec1}
+```
+
+# 2. Overview of gesture-pause overlap
+
+## 2.1 Overlap rate by pause type
+
+```{r sec2_1}
+```
+
+## 2.2 Pause duration: descriptive statistics
+
+```{r sec2_2}
+```
+
+## 2.3 Difference between pause types
+
+```{r sec2_3}
+```
+
+## 2.4 Bayesian t-test on log-transformed durations
+
+```{r sec2_4}
+```
+
+## 2.5 Equivalence test (TOST) on log-transformed durations
+
+```{r sec2_5}
+```
+
+## 2.6 Figure: distribution of pause duration
+
+```{r sec2_6}
+```
+
+## 2.7 Peak of the density curves (reported in the text)
+
+```{r sec2_7}
+```
+
+# 3. Gesture timing relative to pause boundaries
+
+## 3.1 Position of the whole gesture relative to the pause
+
+```{r sec3_1}
+```
+
+# 4. Distribution of dominant phases
+
+## 4.1 Counts and proportions by pause type
+
+```{r sec4_1}
+```
+
+## 4.2 Association test
+
+```{r sec4_2}
+```
+
+## 4.3 Figure
+
+```{r sec4_3}
+```
+
+# 5. Gesture configurations
+
+## 5.1 Number of pauses per configuration
+
+```{r sec5_1}
+```
+
+## 5.2 Position of the gesture relative to the pause
+
+```{r sec5_2}
+```
+
+## 5.3 Share of the pause occupied by the dominant phase
+
+```{r sec5_3}
+```
+
+## 5.4 Figure: gesture position relative to the pause, by configuration
+
+```{r sec5_4}
+```
+
+## 5.5 Figure: timeline of the three configurations
+
+```{r sec5_5, fig.width=8, fig.height=4}
+```
+
+# 6. Preparation (anticipatory)
+
+## 6.1 Descriptive statistics: normalised preparation onset
+
+```{r sec6_1}
+```
+
+## 6.2 Significance test between pause types
+
+```{r sec6_2}
+```
+
+## 6.3 Absolute values: preparation onset relative to the end of the pause
+
+```{r sec6_3}
+```
+
+## 6.4 Link with turn transition
+
+```{r sec6_4}
+```
+
+## 6.5 Figure
+
+```{r sec6_5}
+```
+
+# 7. Retraction (conclusive)
+
+## 7.1 Descriptive statistics: normalised retraction offset
+
+```{r sec7_1}
+```
+
+## 7.2 Significance test between pause types
+
+```{r sec7_2}
+```
+
+## 7.3 Is the retraction offset explained by pause duration?
+
+```{r sec7_3}
+```
+
+## 7.4 Figure: preparation onset (a) and retraction offset (b)
+
+```{r sec7_4, fig.width=10, fig.height=5}
+```
+
+# 8. Stroke and Hold (overlapping)
+
+## 8.1 Composition of the overlapping configuration
+
+```{r sec8_1}
+```
+
+## 8.2 Whole gesture relative to the pause, by pause type
+
+```{r sec8_2}
+```
+
+## 8.3 Phase-level timing (dominant stroke and hold)
+
+```{r sec8_3}
+```
+
+## 8.4 Figure: phase onset (a) and offset (b)
+
+```{r sec8_4, fig.width=9, fig.height=4.5}
+```
+
+# 9. PPC analyses
+
+## 9.1 Distribution of configurations by PPC status
+
+```{r sec9_1}
+```
+
+## 9.2 Gesture timing by PPC status, within each configuration
+
+```{r sec9_2}
+```
+
+# Session info
+
+```{r session}
+```

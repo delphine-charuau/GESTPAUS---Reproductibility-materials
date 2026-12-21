@@ -119,7 +119,7 @@ The ELAN annotation files (.eaf), including the manual corrections and additiona
 
 ## Licence
 
-The source code in this repository is released under the MIT License (see the LICENSE file). This licence applies to the code only and does not extend to the MULTISIMO corpus, its annotations or the derived datasets.
+The source code in this repository is released under the MIT License. This licence applies to the code only and does not extend to the MULTISIMO corpus, its annotations or the derived datasets.
 
 ## Citation
 

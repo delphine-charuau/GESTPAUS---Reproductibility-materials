@@ -1,3 +1,2 @@
 pympi-ling
 pandas
-openpyxl

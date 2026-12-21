@@ -40,7 +40,7 @@ The full `sessionInfo()` is printed at the end of `analysis.R`.
 
 ## Data
 
-Annotations come from the MULTISIMO corpus [https://aclanthology.org/L18-1466/]. The analysed sections are the introduction and the three questions of the report task: 1160 pauses (426 within-speaker, 734 between-speaker), of which 122 overlap with at least one representational gesture. These pauses give **126 gesture-pause overlaps**, which are the rows of `df_gestpause.csv` and the unit of analysis (four pauses overlap with two gestures; a gesture overlapping two pauses is counted once per pause).
+Annotations come from the MULTISIMO corpus (https://aclanthology.org/L18-1466/). The analysed sections are the introduction and the three questions of the report task: 1160 pauses (426 within-speaker, 734 between-speaker), of which 122 overlap with at least one representational gesture. These pauses give **126 gesture-pause overlaps**, which are the rows of `df_gestpause.csv` and the unit of analysis (four pauses overlap with two gestures; a gesture overlapping two pauses is counted once per pause).
 
 `df_gestpause.csv` uses a comma as field separator and a period as decimal mark.
 
@@ -123,7 +123,7 @@ The source code in this repository is released under the MIT License (see the LI
 
 ## Citation
 
-CHARUAU, D. & HARTE N. (under review). Gesture-Pause Timing as a Cue for Turn Management in Multiparty Interaction. Philosophical Transactions B.
+CHARUAU, D. & HARTE, N. (under review). Gesture-Pause Timing as a Cue for Turn Management in Multiparty Interaction. Philosophical Transactions B.
 
 ## Contact
 
